@@ -1,0 +1,7 @@
+---
+- name: AutoOps Application Deployment
+  hosts: linux_lab
+  gather_facts: true
+
+  roles:
+    - app_deploy

@@ -1,0 +1,6 @@
+---
+app_name: "AutoOps"
+app_version: "1.0.0"
+app_environment: "development"
+app_directory: "/tmp/autoops-lab"
+

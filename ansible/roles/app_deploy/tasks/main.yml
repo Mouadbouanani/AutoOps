@@ -1,0 +1,22 @@
+---
+- name: Create application directory
+  ansible.builtin.file:
+    path: "{{ app_directory }}"
+    state: directory
+    mode: "0755"
+
+- name: Deploy application HTML page
+  ansible.builtin.template:
+    src: "{{ playbook_dir }}/../templates/index.html.j2"
+    dest: "{{ app_directory }}/index.html"
+    mode: "0644"
+
+- name: Verify deployed application
+  ansible.builtin.stat:
+    path: "{{ app_directory }}/index.html"
+  register: deployed_file
+
+- name: Display deployment result
+  ansible.builtin.debug:
+    msg: "Application {{ app_name }} deployed successfully"
+  when: deployed_file.stat.exists

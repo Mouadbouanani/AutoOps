@@ -1,0 +1,7 @@
+---
+- name: AutoOps System Information
+  hosts: linux_lab
+  gather_facts: true
+
+  roles:
+    - system_info
