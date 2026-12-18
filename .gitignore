@@ -1,5 +1,19 @@
+venv/*
+# Python
 venv/
 __pycache__/
-.pytest_cache/
-.env
 *.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
